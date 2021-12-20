@@ -3,3 +3,4 @@ Aplikacija za apoteku
 2. Da li je dovoljno da za osobe kojima mjerimo pritisak čuvamo ime, prezime, JMBG, gornji i donji pritisak?
 3. Osim lijekova da li je potrebno voditi evidenciju o ostalim artiklima koji nisu lijekovi (steznici, zavojiti, itd.)?
 4. Da li je potrebno implementovati zaštitu podataka putem definisanja korisničkih računa?
+5. Da li je potrebno generisati izvještaje dnevno, mjesečno, godišnje ili izvještaj za određeni period?
