@@ -6,3 +6,6 @@ Aplikacija za apoteku
 5. Da li je potrebno generisati izvještaje dnevno, mjesečno, godišnje ili izvještaj za određeni period?
 6. Da li je potrebno izdavanje faktura?
 7. Da li je potrebno u fakturama dodavati način konzumacije lijeka?
+8. Da li je potreban prenos podataka o lijekovima na drugi računar putem dokumenata?
+9. Da li je potrebno izdavati potvrde o mjerenju pritiska?
+10. Da li je potrebno dokumentovanje mjerenja visine i kilaže kao što je to urađeno sa mjerenjem pritiska?
